@@ -1,0 +1,6 @@
+{
+    "functions": {
+      "api/chat.js": { "runtime": "edge" }
+    },
+    "routes": [{ "src": "/(.*)", "dest": "/frontend/index.html" }]
+  }

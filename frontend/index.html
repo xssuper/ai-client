@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gemini AI 客户端</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script defer src="./script.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col items-center h-screen">
+  <div class="w-full max-w-2xl mt-10 bg-white rounded-lg shadow p-6 flex flex-col">
+    <h1 class="text-2xl font-bold mb-4 text-center">Gemini AI 聊天</h1>
+    <div id="chat" class="flex-1 overflow-y-auto p-2 border rounded bg-gray-50"></div>
+    <form id="form" class="flex mt-4">
+      <input id="input" type="text" class="flex-1 border rounded-l px-3 py-2" placeholder="输入你的问题…" />
+      <button class="bg-blue-500 text-white px-4 rounded-r">发送</button>
+    </form>
+  </div>
+</body>
+</html>
