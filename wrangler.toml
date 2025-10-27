@@ -3,4 +3,4 @@ main = "api/chat.js"
 compatibility_date = "2025-10-27"
 
 [vars]
-GEMINI_API_KEY = "AIzaSyCZfRDTlMupgPd0_nZIpeJTOjF4xMINcuY"
+GEMINI_API_KEY = "xxx"
